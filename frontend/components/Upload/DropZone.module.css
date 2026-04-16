@@ -1,0 +1,138 @@
+.wrapper {
+  padding: 0.25rem;
+  max-width: 42rem;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.dropzone {
+  border: 2px dashed var(--border-hover);
+  border-radius: var(--radius-lg);
+  padding: 3rem;
+  text-align: center;
+  cursor: pointer;
+  background-color: var(--surface-base);
+  transition: all 0.2s ease;
+}
+
+.dropzone:hover {
+  border-color: var(--text-secondary);
+}
+
+.dropzoneActive {
+  border-color: var(--accent-primary);
+  background-color: rgba(124, 58, 237, 0.05);
+}
+
+.iconCircle {
+  width: 4rem;
+  height: 4rem;
+  margin: 0 auto 1rem;
+  background-color: var(--surface-elevated);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconDefault {
+  color: var(--text-tertiary);
+}
+
+.iconActive {
+  color: var(--accent-primary);
+}
+
+.title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+}
+
+.uploadQueue {
+  padding: 1.5rem;
+}
+
+.queueHeader {
+  font-weight: 600;
+  font-size: 0.875rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.fileList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.fileItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  background-color: var(--surface-elevated);
+  border: 1px solid var(--border-color);
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  overflow: hidden;
+}
+
+.fileName {
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.fileSize {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+
+.removeBtn {
+  padding: 0.25rem;
+  border-radius: 0.25rem;
+  transition: background-color 0.2s;
+  color: var(--text-secondary);
+}
+
+.removeBtn:hover {
+  background-color: var(--border-color);
+}
+
+.errorText {
+  color: var(--accent-error);
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.successBanner {
+  padding: 1.5rem;
+  text-align: center;
+  color: var(--accent-success);
+  background-color: rgba(16, 185, 129, 0.1);
+  border-bottom-left-radius: var(--radius-lg);
+  border-bottom-right-radius: var(--radius-lg);
+}
+
+.successIcon {
+  margin: 0 auto 0.5rem;
+}

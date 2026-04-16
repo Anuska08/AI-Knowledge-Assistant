@@ -1,0 +1,107 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 64px);
+  width: 100%;
+  max-width: 64rem;
+  margin: 0 auto;
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+}
+
+.messagesArea {
+  flex: 1;
+  overflow-y: auto;
+  width: 100%;
+  position: relative;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-tertiary);
+  padding: 2rem;
+  text-align: center;
+}
+
+.emptyIcon {
+  width: 4rem;
+  height: 4rem;
+  border-radius: var(--radius-xl);
+  background-color: var(--surface-elevated);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border-color);
+  font-size: 1.875rem;
+  margin-bottom: 1rem;
+}
+
+.emptyTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.emptyDesc {
+  max-width: 28rem;
+  line-height: 1.5;
+}
+
+.messageList {
+  padding: 1rem 0;
+}
+
+.streamingState {
+  padding: 1rem 1.5rem;
+}
+
+.inputArea {
+  padding: 1rem 1.5rem;
+  background-color: var(--surface-base);
+  border-top: 1px solid var(--border-color);
+}
+
+.form {
+  display: flex;
+  gap: 0.5rem;
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: 48rem;
+  margin: 0 auto;
+}
+
+.input {
+  flex: 1;
+  height: 3rem !important;
+  background-color: var(--surface-elevated) !important;
+  border: 1px solid var(--border-hover) !important;
+  border-radius: var(--radius-xl) !important;
+  padding: 0 1rem !important;
+  box-shadow: var(--shadow-sm);
+}
+
+.input:focus-visible {
+  outline: none;
+  border-color: var(--accent-primary) !important;
+}
+
+.btn {
+  height: 3rem !important;
+  width: 3rem !important;
+  border-radius: var(--radius-xl) !important;
+  flex-shrink: 0;
+}
+
+.footerText {
+  text-align: center;
+  margin-top: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+}
